@@ -1,0 +1,35 @@
+Project Name: Grocery Management System
+
+Introduction
+User stories describe the features and requirements of a system from the user's point of view. They follow the standard Agile format.
+
+User Stories
+1. Grocery Store Owner
+As a Grocery Store Owner, I want to view daily sales reports, so that I can monitor business performance.
+
+2. System Administrator
+As a System Administrator, I want to manage user accounts, so that only authorized users can access the system.
+
+3. Inventory Manager
+As an Inventory Manager, I want to add and update product stock, so that inventory records remain accurate.
+
+4. Inventory Manager
+As an Inventory Manager, I want to receive low-stock alerts, so that I can reorder products on time.
+
+5. Cashier
+As a Cashier, I want to generate customer bills, so that customers can complete their purchases easily.
+
+6. Customer
+As a Customer, I want to view available grocery products, so that I can choose the products I need.
+
+7. Customer
+As a Customer, I want to view product prices, so that I can plan my grocery purchases according to my budget.
+
+8. Supplier
+As a Supplier, I want to receive product orders from the grocery store, so that I can supply the required products.
+
+9. Cashier
+As a Cashier, I want to record customer payments, so that all transactions are maintained properly.
+
+10. Grocery Store Owner
+As a Grocery Store Owner, I want to view inventory and sales reports, so that I can make better business decisions.
