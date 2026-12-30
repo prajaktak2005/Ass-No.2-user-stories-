@@ -1,42 +1,53 @@
-Stakeholder Identification
+**Stakeholder Identification**
 
-1. Store Owner
-Role: Business Owner
+1. Customer
+Role: Uses the system to purchase grocery products.
+
+Responsibilities
+1) Register and log in.
+2) View available grocery products.
+3) Search for grocery products.
+4) Add products to the shopping cart.
+5) Place grocery orders.
+6) Check order status.
+
+3. Administrator
+Role: Manages the grocery management system.
+
 Responsibilities:
-Manage overall grocery store activities.
-Monitor sales and profits.
-Manage employees.
-Make business decisions.
+1) Add, update, and delete grocery products.
+2) Manage product categories.
+3) Manage customer accounts.
+4) Monitor product availability.
+5) Manage customer orders.
+6) Update order status.
 
-2. Admin
-Role: System Administrator
+3. Store Manager
+Role: Manages daily grocery store operations.
+
 Responsibilities:
-Manage user accounts.
-Add, update and delete product details.
-Monitor system activities.
-Maintain system security.
+1) Monitor grocery product availability.
+2) Maintain stock information.
+3) Check product prices.
+4) Manage product inventory.
+5) Ensure products are available for customers.
 
-3. Cashier
-Role: Sales Handler
+4. Delivery Staff
+Role: Handles the delivery of customer orders.
+
 Responsibilities:
-Generate customer bills.
-Handle customer payments.
-Record daily sales.
-Provide bills to customers.
+1) View assigned customer orders.
+2) Check customer delivery details.
+3) Deliver grocery products.
+4) Update delivery status.
+5) Inform customers about delivery updates.
 
-4. Supplier
-Role: Product Supplier
+5. Management
+Role: Monitors overall grocery business activities.
+
 Responsibilities:
-Supply grocery products to the store.
-Provide product details and prices.
-Maintain regular product delivery.
-Inform the store about product availability.
-
-5. Customer
-Role: Buyer
-Responsibilities:
-View available grocery products.
-Purchase grocery items.
-Check product prices.
-Receive bills after purchases.
-
+1) View sales reports.
+2) Monitor customer orders.
+3) Track business performance.
+4) Monitor inventory details.
+5) Make decisions to improve business operations.
