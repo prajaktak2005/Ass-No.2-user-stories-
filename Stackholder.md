@@ -1,8 +1,8 @@
 **Stakeholder Identification**
 
 1. Customer
-Role: Uses the system to purchase grocery products.
 
+Role: Uses the system to purchase grocery products.
 Responsibilities
 1) Register and log in.
 2) View available grocery products.
@@ -12,8 +12,8 @@ Responsibilities
 6) Check order status.
 
 3. Administrator
+   
 Role: Manages the grocery management system.
-
 Responsibilities:
 1) Add, update, and delete grocery products.
 2) Manage product categories.
@@ -23,8 +23,8 @@ Responsibilities:
 6) Update order status.
 
 3. Store Manager
+   
 Role: Manages daily grocery store operations.
-
 Responsibilities:
 1) Monitor grocery product availability.
 2) Maintain stock information.
@@ -33,8 +33,8 @@ Responsibilities:
 5) Ensure products are available for customers.
 
 4. Delivery Staff
-Role: Handles the delivery of customer orders.
 
+Role: Handles the delivery of customer orders.
 Responsibilities:
 1) View assigned customer orders.
 2) Check customer delivery details.
@@ -43,8 +43,8 @@ Responsibilities:
 5) Inform customers about delivery updates.
 
 5. Management
+   
 Role: Monitors overall grocery business activities.
-
 Responsibilities:
 1) View sales reports.
 2) Monitor customer orders.
